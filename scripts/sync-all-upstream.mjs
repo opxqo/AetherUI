@@ -422,8 +422,9 @@ if (addedItems.length > 0) {
 
   const closeIdx = catalogContent.lastIndexOf("\n];");
   if (closeIdx === -1) throw new Error("Could not find closing ]; in catalog.js");
+  const prefix = catalogContent.slice(0, closeIdx).replace(/,\s*$/, "");
   catalogContent =
-    catalogContent.slice(0, closeIdx) +
+    prefix +
     ",\n" +
     newCatalogBlocks +
     catalogContent.slice(closeIdx);

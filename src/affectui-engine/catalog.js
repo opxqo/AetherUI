@@ -2571,7 +2571,7 @@ export const AFFECTUI_CATALOG = [
     loadCleanSource: null,
     loadDocs: () => import("./docs-BFCldx5y.js").then(m => m.docs),
     loadCleanDocs: null
-  },,
+  },
   {
     slug: "agent-crew",
     name: "Agent Crew",
