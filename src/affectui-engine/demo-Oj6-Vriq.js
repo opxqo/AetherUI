@@ -1,0 +1,17 @@
+import{t as e}from"./react-BkAXpnfr.js";import{t}from"./jsx-runtime-CTsRTJUX.js";/* empty css             */var n=e(),r=t();function i({size:e=14,label:t,className:n,...i}){return(0,r.jsxs)(r.Fragment,{children:[(0,r.jsx)(`style`,{href:`ui-spinner`,precedence:`default`,children:a}),(0,r.jsxs)(`svg`,{...i,className:[`ui-spn`,n].filter(Boolean).join(` `),viewBox:`0 0 16 16`,width:e,height:e,...t?{role:`status`,"aria-label":t}:{"aria-hidden":!0},children:[(0,r.jsx)(`circle`,{cx:`8`,cy:`8`,r:`6`,fill:`none`,stroke:`currentColor`,strokeOpacity:`0.2`,strokeWidth:`2`}),(0,r.jsx)(`path`,{d:`M8 2a6 6 0 0 1 6 6`,fill:`none`,stroke:`currentColor`,strokeWidth:`2`,strokeLinecap:`round`})]})]})}var a=`
+/* One turn every --ui-spn-speed – override it on .ui-spn (see Theming in the docs) */
+.ui-spn {
+  --ui-spn-speed: 750ms;
+  display: inline-block;
+  flex: none;
+  vertical-align: middle;
+  animation: ui-spn-turn var(--ui-spn-speed) linear infinite;
+}
+@keyframes ui-spn-turn { to { rotate: 360deg; } }
+
+/* Reduced motion: it still turns – it is the only sign that work goes on – but slowly */
+@media (prefers-reduced-motion: reduce) {
+  .ui-spn { --ui-spn-speed: 2400ms; }
+}
+`,o=[{name:`Type check`,took:`12s`,at:1100},{name:`Lint`,took:`8s`,at:1900},{name:`Unit tests`,took:`41s`,at:3200},{name:`Eval suite`,took:`1m 04s`,at:4300}];function s(){return(0,r.jsx)(`svg`,{className:`spd-tick`,viewBox:`0 0 16 16`,width:`14`,height:`14`,"aria-label":`Passed`,role:`img`,children:(0,r.jsx)(`path`,{d:`M3.5 8.5 6.5 11.5 12.5 4.5`,fill:`none`,stroke:`currentColor`,strokeWidth:`1.8`,strokeLinecap:`round`,strokeLinejoin:`round`})})}function c(){let[e,t]=(0,n.useState)(0),[a,c]=(0,n.useState)(0);(0,n.useEffect)(()=>{let e=performance.now(),n=window.setInterval(()=>{let n=performance.now()-e;c(n),n>7600&&(c(0),t(e=>e+1))},100);return()=>window.clearInterval(n)},[e]);let l=o.filter(e=>a>=e.at).length,u=l<o.length;return(0,r.jsxs)(`div`,{className:`spd-demo spd-demo--classic`,children:[(0,r.jsx)(`div`,{className:`spd-demo__tray`,children:(0,r.jsxs)(`section`,{className:`spd-democ spd-demo__card`,"aria-label":`Checks`,children:[(0,r.jsxs)(`header`,{className:`spd-democ__head`,children:[(0,r.jsxs)(`span`,{className:`spd-democ__title`,children:[(0,r.jsx)(`b`,{children:`Checks`}),(0,r.jsxs)(`span`,{children:[l,`/`,o.length]})]}),(0,r.jsxs)(`button`,{type:`button`,className:`spd-btn`,"aria-disabled":u||void 0,onClick:()=>{u||(c(0),t(e=>e+1))},children:[(0,r.jsx)(`span`,{className:`spd-btn__icon`,children:u?(0,r.jsx)(i,{}):(0,r.jsx)(`svg`,{viewBox:`0 0 16 16`,width:`14`,height:`14`,"aria-hidden":!0,children:(0,r.jsx)(`path`,{d:`M13 8a5 5 0 1 1-1.5-3.55M13 3v2.5h-2.5`,fill:`none`,stroke:`currentColor`,strokeWidth:`1.6`,strokeLinecap:`round`,strokeLinejoin:`round`})})}),u?`Running`:`Re-run`]})]}),(0,r.jsx)(`ul`,{className:`spd-list`,children:o.map(e=>{let t=a>=e.at;return(0,r.jsxs)(`li`,{className:`spd-row`,"data-done":t||void 0,children:[(0,r.jsx)(`span`,{className:`spd-row__icon`,children:t?(0,r.jsx)(s,{}):(0,r.jsx)(i,{label:`${e.name} running`})}),(0,r.jsx)(`span`,{className:`spd-row__name`,children:e.name}),(0,r.jsx)(`span`,{className:`spd-row__took`,children:t?e.took:``})]},e.name)})})]})}),(0,r.jsx)(`div`,{className:`spd-sizes`,"aria-label":`Sizes`,children:[12,14,16,20].map(e=>(0,r.jsxs)(`span`,{className:`spd-size`,children:[(0,r.jsx)(`span`,{className:`spd-size__box`,children:(0,r.jsx)(i,{size:e})}),(0,r.jsx)(`small`,{children:e})]},e))})]})}export{c as default};
+export { i as __InnerComponent };

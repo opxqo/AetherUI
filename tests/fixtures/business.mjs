@@ -459,4 +459,21 @@ businessProps['mission-timeline'] = { since: Date.now() - 3600000, agents: [{ id
 businessProps['run-inspector'] = { run: { id: "main", name: "Orchestrator", kind: "agent", status: "running", start: 0, model: "Opus", task: "Launch", children: [] } };
 businessProps['running-now'] = { tasks: [] };
 businessProps['tag-input'] = { value: [] };
+businessProps['agent-crew'] = { root: { id: "lead", name: "Lead", status: "active", children: [] }, handoffs: [] };
+businessProps['agent-finder'] = { agents: [] };
+businessProps['agent-flame-graph'] = { root: { id: "root", name: "Run", kind: "agent", status: "done", start: 0, end: 100, children: [] } };
+businessProps['agent-metro-map'] = { lines: [], stations: [] };
+businessProps['agent-overlap-map'] = { people: [], conflicts: [] };
+businessProps['agent-router'] = { router: { id: "router", name: "Router" }, agents: [], requests: [] };
+businessProps['agent-sequence'] = { participants: [], messages: [] };
+businessProps['agent-workbench'] = { user: { name: "User", message: "Review" }, agent: { id: "assistant", name: "Assistant", details: [] }, tools: [], files: [], steps: [] };
+businessProps['diff-timeline'] = { agent: { id: "coder", name: "Coder" }, context: "PR #1", edits: [], elapsed: 0, duration: 60 };
+businessProps['dropdown-menu'] = { trigger: () => null, items: [] };
+businessProps['handoff-swimlanes'] = { lanes: [], tasks: [] };
+businessProps['memory-graph'] = { agent: { id: "a1", name: "Agent" }, memories: [] };
+businessProps['model-router'] = { models: [{ id: "m1", name: "Model 1", p95: 1, cost: 0.01 }], strategies: [{ id: "balanced", label: "Balanced", shares: { m1: 100 } }], live: { strategy: "balanced", fallback: { enabled: false, from: "m1", to: "m1" } } };
+businessProps['model-usage'] = { companies: [] };
+businessProps['reasoning-summary'] = { steps: [] };
+businessProps['tool-calls-network'] = { calls: [] };
+businessProps['voice-session'] = { agent: { id: "v1", name: "Voice", color: "#0190fe" }, status: "idle", turns: [] };
 

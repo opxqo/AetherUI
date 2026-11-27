@@ -1,0 +1,1 @@
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { DropdownMenu, DropdownMenuRaw, DropdownMenuDemo, type DropdownMenuProps } from \"@aether-ui/react/ui/clean/dropdown-menu\";\nexport { default } from \"@aether-ui/react/ui/clean/dropdown-menu\";\n";export{e as default};

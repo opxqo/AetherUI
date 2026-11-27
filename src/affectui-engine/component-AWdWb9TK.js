@@ -1,1 +1,1 @@
-var e=``;export{e as default};
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { Dropzone, DropzoneRaw, DropzoneDemo, type DropzoneProps } from \"@aether-ui/react/ui/dropzone\";\nexport { default } from \"@aether-ui/react/ui/dropzone\";\n";export{e as default};

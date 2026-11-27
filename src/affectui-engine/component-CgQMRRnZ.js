@@ -1,0 +1,1 @@
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { ConflictRadar, ConflictRadarRaw, ConflictRadarDemo, type ConflictRadarProps } from \"@aether-ui/react/ui/conflict-radar\";\nexport { default } from \"@aether-ui/react/ui/conflict-radar\";\n";export{e as default};

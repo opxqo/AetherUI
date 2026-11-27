@@ -1,1 +1,1 @@
-var e=``;export{e as default};
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { CommitTrail, CommitTrailRaw, CommitTrailDemo, type CommitTrailProps } from \"@aether-ui/react/ui/clean/commit-trail\";\nexport { default } from \"@aether-ui/react/ui/clean/commit-trail\";\n";export{e as default};

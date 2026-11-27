@@ -1,0 +1,1 @@
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { Resizable, ResizableRaw, ResizableDemo, type ResizableProps } from \"@aether-ui/react/ui/clean/resizable\";\nexport { default } from \"@aether-ui/react/ui/clean/resizable\";\n";export{e as default};

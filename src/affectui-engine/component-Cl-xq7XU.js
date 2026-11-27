@@ -1,0 +1,1 @@
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { ColorPicker, ColorPickerRaw, ColorPickerDemo, type ColorPickerProps } from \"@aether-ui/react/ui/color-picker\";\nexport { default } from \"@aether-ui/react/ui/color-picker\";\n";export{e as default};

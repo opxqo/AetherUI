@@ -1,1 +1,1 @@
-var e=``;export{e as default};
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { ContextWindow, ContextWindowRaw, ContextWindowDemo, type ContextWindowProps } from \"@aether-ui/react/ui/clean/context-window\";\nexport { default } from \"@aether-ui/react/ui/clean/context-window\";\n";export{e as default};

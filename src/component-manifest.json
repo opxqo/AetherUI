@@ -15,7 +15,7 @@
     "primary": "ChatComposer",
     "exports": [],
     "classic": "demo-DpacwbXU.js",
-    "clean": "demo.clean-A-oeZpjQ.js"
+    "clean": "demo.clean-CIeFLHSf.js"
   },
   {
     "slug": "thinking-state",
@@ -137,7 +137,7 @@
     "kind": "component",
     "primary": "Toaster",
     "exports": [],
-    "classic": "demo-MeG5IsHV.js",
+    "classic": "demo-JE6ObpkR.js",
     "clean": "demo.clean-ChOxoGil.js"
   },
   {
@@ -264,8 +264,8 @@
     "kind": "component",
     "primary": "AgentRecap",
     "exports": [],
-    "classic": "demo-fNpbxfT2.js",
-    "clean": "demo.clean-Dm8BDP_N.js"
+    "classic": "demo-TBqxOPpw.js",
+    "clean": "demo.clean-B0K-_2AY.js"
   },
   {
     "slug": "agent-steering",
@@ -283,7 +283,7 @@
     "primary": "AgentTree",
     "exports": [],
     "classic": "demo-Us8dh7Be.js",
-    "clean": "demo.clean-DV2b8YvT.js"
+    "clean": "demo.clean-BWNbuLJ5.js"
   },
   {
     "slug": "autonomy-dial",
@@ -345,8 +345,8 @@
     "kind": "component",
     "primary": "CostWaterfall",
     "exports": [],
-    "classic": "demo-zGx1CXQ0.js",
-    "clean": "demo.clean-D5iiRRQ6.js"
+    "classic": "demo-DM7v9sHH.js",
+    "clean": "demo.clean-BYou8rRu.js"
   },
   {
     "slug": "decision-tree",
@@ -401,8 +401,8 @@
     "kind": "component",
     "primary": "IntegrationPicker",
     "exports": [],
-    "classic": "demo-Cdb-Mur0.js",
-    "clean": "demo.clean-pF7MsO_u.js"
+    "classic": "demo-DbgAEJs1.js",
+    "clean": "demo.clean-DHCFGpJH.js"
   },
   {
     "slug": "integration-settings",
@@ -534,8 +534,8 @@
     "kind": "component",
     "primary": "ReviewCenter",
     "exports": [],
-    "classic": "demo-CtfWC__n.js",
-    "clean": "demo.clean-CNm5nz0D.js"
+    "classic": "demo-NFpivpju.js",
+    "clean": "demo.clean-BLoNl6On.js"
   },
   {
     "slug": "scheduled-runs",
@@ -618,7 +618,7 @@
     "kind": "component",
     "primary": "Button",
     "exports": [],
-    "classic": "demo-DVhWa7Ha.js",
+    "classic": "demo-C7dZFDpF.js",
     "clean": "demo.clean-CtNokjWZ.js"
   },
   {
@@ -779,7 +779,7 @@
     "exports": [
       "WorkspacePanel"
     ],
-    "classic": "demo-lKJSlyz4.js",
+    "classic": "demo-Du-HQJkn.js",
     "clean": null,
     "secondary": {
       "classic": {
@@ -795,7 +795,7 @@
     "exports": [
       "WorkspacePanel"
     ],
-    "classic": "demo-iQ_bYuOR.js",
+    "classic": "demo-CAKQLL7k.js",
     "clean": null,
     "secondary": {
       "classic": {
@@ -811,7 +811,7 @@
     "exports": [
       "AssistantHome"
     ],
-    "classic": "demo-D2EDa4Yv.js",
+    "classic": "demo-D7RtaqgC.js",
     "clean": null
   },
   {
@@ -822,7 +822,7 @@
     "exports": [
       "AgentChat"
     ],
-    "classic": "demo-ToxzeNBT.js",
+    "classic": "demo-LJR2gfDt.js",
     "clean": null
   },
   {
@@ -833,7 +833,7 @@
     "exports": [
       "AgentRun"
     ],
-    "classic": "demo-BlXLMrSx.js",
+    "classic": "demo-BTY6cpo8.js",
     "clean": null
   },
   {
@@ -844,7 +844,7 @@
     "exports": [
       "Files"
     ],
-    "classic": "demo-CrM0Cj7D.js",
+    "classic": "demo-B-ZpKG7u.js",
     "clean": null
   },
   {
@@ -855,7 +855,7 @@
     "exports": [
       "Folder"
     ],
-    "classic": "demo-Huu_6nZJ.js",
+    "classic": "demo-dOJzaz5B.js",
     "clean": null
   },
   {
@@ -866,7 +866,7 @@
     "exports": [
       "Integrations"
     ],
-    "classic": "demo-DhQ4GTKu.js",
+    "classic": "demo-C5X6I7q8.js",
     "clean": null
   },
   {
@@ -877,7 +877,7 @@
     "exports": [
       "Crm"
     ],
-    "classic": "demo-D5fSvFe9.js",
+    "classic": "demo-CX8-Jeyb.js",
     "clean": null
   },
   {
@@ -888,7 +888,7 @@
     "exports": [
       "Kanban"
     ],
-    "classic": "demo-dixlXPvz.js",
+    "classic": "demo-CVjrAtQ9.js",
     "clean": null
   },
   {
@@ -899,7 +899,7 @@
     "exports": [
       "Analytics"
     ],
-    "classic": "demo-CiSGw3ks.js",
+    "classic": "demo-DnhZ5nO5.js",
     "clean": null
   },
   {
@@ -910,7 +910,7 @@
     "exports": [
       "Onboarding"
     ],
-    "classic": "demo-Czgv1feR.js",
+    "classic": "demo--UakZi9P.js",
     "clean": null
   },
   {
@@ -921,7 +921,7 @@
     "exports": [
       "Evals"
     ],
-    "classic": "demo-C390SntX.js",
+    "classic": "demo-D2zTSa1S.js",
     "clean": null
   },
   {
@@ -932,7 +932,7 @@
     "exports": [
       "SettingsPreferences"
     ],
-    "classic": "demo-Arv9dbQP.js",
+    "classic": "demo-D-DbnIUC.js",
     "clean": null
   },
   {
@@ -943,7 +943,7 @@
     "exports": [
       "SettingsNotifications"
     ],
-    "classic": "demo-Cp7zEXkx.js",
+    "classic": "demo-Chq5C9PN.js",
     "clean": null
   },
   {
@@ -954,7 +954,7 @@
     "exports": [
       "SettingsPrivacy"
     ],
-    "classic": "demo-rNtP-BBQ.js",
+    "classic": "demo-C38xFLqc.js",
     "clean": null
   },
   {
@@ -965,7 +965,7 @@
     "exports": [
       "SettingsSubscription"
     ],
-    "classic": "demo-zlABabNg.js",
+    "classic": "demo-BFVGVVqc.js",
     "clean": null
   },
   {
@@ -976,7 +976,7 @@
     "exports": [
       "SettingsGeneral"
     ],
-    "classic": "demo-BwxU4TSq.js",
+    "classic": "demo-ql8lWTnT.js",
     "clean": null
   },
   {
@@ -987,7 +987,7 @@
     "exports": [
       "SettingsProfile"
     ],
-    "classic": "demo-gVa1JG5C.js",
+    "classic": "demo-DeP0btWG.js",
     "clean": null
   },
   {
@@ -998,7 +998,7 @@
     "exports": [
       "SettingsMembers"
     ],
-    "classic": "demo-BtLHfXvu.js",
+    "classic": "demo-_CjzXMNH.js",
     "clean": null
   },
   {
@@ -1009,7 +1009,7 @@
     "exports": [
       "SettingsModels"
     ],
-    "classic": "demo-S0uh1LPg.js",
+    "classic": "demo-7CCjUdTh.js",
     "clean": null
   },
   {
@@ -1020,7 +1020,7 @@
     "exports": [
       "SettingsSecurity"
     ],
-    "classic": "demo-B50xtz0i.js",
+    "classic": "demo-DQSfJPd9.js",
     "clean": null
   },
   {
@@ -1056,8 +1056,8 @@
     "kind": "block",
     "primary": "MetricsDashboard",
     "exports": [],
-    "classic": "demo-DvV_UZua.js",
-    "clean": "demo.clean-maiYLI3b.js"
+    "classic": "demo-BKQw3KFi.js",
+    "clean": "demo.clean-QrZXP6Xz.js"
   },
   {
     "slug": "pricing-plans",
@@ -1114,8 +1114,8 @@
     "exports": [
       "KPIBoard"
     ],
-    "classic": "demo-RYiSpMzW.js",
-    "clean": "demo.clean-Btvg9GZZ.js"
+    "classic": "demo-BbPkgPVp.js",
+    "clean": "demo.clean-BCULBkXz.js"
   },
   {
     "slug": "agent-gallery",
@@ -1296,7 +1296,7 @@
     "kind": "illustration",
     "primary": "GlassFolder",
     "exports": [],
-    "classic": "demo-B8fX4uR4.js",
+    "classic": "demo-DL77y48y.js",
     "clean": null
   },
   {
@@ -1365,7 +1365,7 @@
   {
     "slug": "gradient-text",
     "name": "Gradient Text",
-    "kind": "motion",
+    "kind": "component",
     "primary": "GradientText",
     "exports": [],
     "classic": "demo-Dcdtba_V.js",
@@ -1409,7 +1409,7 @@
   {
     "slug": "text-reveal",
     "name": "Text Reveal",
-    "kind": "motion",
+    "kind": "component",
     "primary": "TextReveal",
     "exports": [],
     "classic": "demo-DU0pIcNJ.js",
@@ -1430,8 +1430,8 @@
     "kind": "component",
     "primary": "Dialog",
     "exports": [],
-    "classic": "dialog.js",
-    "clean": null
+    "classic": "demo-Cg2zKBvA.js",
+    "clean": "demo.clean-FgHLcCb5.js"
   },
   {
     "slug": "model-catalog",
@@ -1475,8 +1475,8 @@
     "kind": "component",
     "primary": "AgentTrail",
     "exports": [],
-    "classic": "demo-jvck1s8x.js",
-    "clean": "demo.clean-BOZQRtt3.js"
+    "classic": "demo-CrNp-LF-.js",
+    "clean": "demo.clean-BqTyPVEk.js"
   },
   {
     "slug": "approval-gates",
@@ -1520,8 +1520,8 @@
     "kind": "component",
     "primary": "DecisionCard",
     "exports": [],
-    "classic": "demo-CRxdoIMg.js",
-    "clean": "demo.clean-Crfsu0Zq.js"
+    "classic": "demo-L_NTg3t-.js",
+    "clean": "demo.clean-CiaUSw87.js"
   },
   {
     "slug": "judge-bracket",
@@ -1610,8 +1610,8 @@
     "kind": "component",
     "primary": "MissionControl",
     "exports": [],
-    "classic": "demo-Djwi_Ox1.js",
-    "clean": "demo.clean-DjPeWG_V.js"
+    "classic": "demo-BT7N-IhV.js",
+    "clean": "demo.clean-CBgUQ0SG.js"
   },
   {
     "slug": "mission-timeline",
@@ -1619,8 +1619,8 @@
     "kind": "component",
     "primary": "MissionTimeline",
     "exports": [],
-    "classic": "demo--BLoUX-y.js",
-    "clean": "demo.clean-BcFQKSOU.js"
+    "classic": "demo-4JNkPICH.js",
+    "clean": "demo.clean-CIbDOHWs.js"
   },
   {
     "slug": "run-inspector",
@@ -1629,7 +1629,7 @@
     "primary": "RunInspector",
     "exports": [],
     "classic": "demo-CLxqArVY.js",
-    "clean": "demo.clean-BCx0F1ko.js"
+    "clean": "demo.clean-AMZ4ckMF.js"
   },
   {
     "slug": "inspect-agent-card",
@@ -1657,7 +1657,7 @@
     "exports": [
       "AgentActivity"
     ],
-    "classic": "demo-C7WsrzKw.js",
+    "classic": "demo-DvGwBMEH.js",
     "clean": null
   },
   {
@@ -1668,7 +1668,7 @@
     "exports": [
       "AgentChatProgress"
     ],
-    "classic": "demo-CWzkI9x5.js",
+    "classic": "demo-QirMq6GN.js",
     "clean": null
   },
   {
@@ -1679,7 +1679,7 @@
     "exports": [
       "AgentChatRail"
     ],
-    "classic": "demo-DKyl2v72.js",
+    "classic": "demo-DbuiCr89.js",
     "clean": null
   },
   {
@@ -1690,7 +1690,7 @@
     "exports": [
       "AgentMemory"
     ],
-    "classic": "demo-Cd2Yjm_1.js",
+    "classic": "demo-DV0NdThT.js",
     "clean": null
   },
   {
@@ -1701,7 +1701,7 @@
     "exports": [
       "AgentOrchestration"
     ],
-    "classic": "demo-DVT6Pk18.js",
+    "classic": "demo-DOXBOfiq.js",
     "clean": null
   },
   {
@@ -1712,7 +1712,7 @@
     "exports": [
       "AgentPermissions"
     ],
-    "classic": "demo-SHAVVcC3.js",
+    "classic": "demo-qPybFHG4.js",
     "clean": null
   },
   {
@@ -1723,7 +1723,7 @@
     "exports": [
       "AgentSchedules"
     ],
-    "classic": "demo-CeaFbS0E.js",
+    "classic": "demo-BFtZI1gH.js",
     "clean": null
   },
   {
@@ -1734,7 +1734,7 @@
     "exports": [
       "AgentTasks"
     ],
-    "classic": "demo-BHUc4czl.js",
+    "classic": "demo-0vIA71_R.js",
     "clean": null
   },
   {
@@ -1745,7 +1745,7 @@
     "exports": [
       "AgentThread"
     ],
-    "classic": "demo-xnRzgFd4.js",
+    "classic": "demo-BG3OIAFk.js",
     "clean": null
   },
   {
@@ -1756,7 +1756,7 @@
     "exports": [
       "AgentUsage"
     ],
-    "classic": "demo-BHrI348z.js",
+    "classic": "demo-D6KmvJEk.js",
     "clean": null
   },
   {
@@ -1767,7 +1767,7 @@
     "exports": [
       "AssistantOverview"
     ],
-    "classic": "demo-DQSyvY-H.js",
+    "classic": "demo-BZ6pagJQ.js",
     "clean": null
   },
   {
@@ -1778,7 +1778,7 @@
     "exports": [
       "Inbox"
     ],
-    "classic": "demo-CgB223NM.js",
+    "classic": "demo-BnupsPQK.js",
     "clean": null
   },
   {
@@ -1789,7 +1789,7 @@
     "exports": [
       "OnboardingBrand"
     ],
-    "classic": "demo-Oflgsu2j.js",
+    "classic": "demo-DaG_j7aR.js",
     "clean": null
   },
   {
@@ -1800,7 +1800,7 @@
     "exports": [
       "OnboardingReady"
     ],
-    "classic": "demo-C1POnxLN.js",
+    "classic": "demo-Cm7yOm-i.js",
     "clean": null
   },
   {
@@ -1811,7 +1811,7 @@
     "exports": [
       "OnboardingTone"
     ],
-    "classic": "demo-BKodF2uO.js",
+    "classic": "demo-CpSfnM1C.js",
     "clean": null
   },
   {
@@ -1822,7 +1822,7 @@
     "exports": [
       "OnboardingWebsite"
     ],
-    "classic": "demo-xSHI4FTH.js",
+    "classic": "demo-DJoXUtpE.js",
     "clean": null
   },
   {
@@ -1833,7 +1833,700 @@
     "exports": [
       "WorkflowBuilder"
     ],
-    "classic": "demo-yYJlD65g.js",
+    "classic": "demo-D188O8sl.js",
+    "clean": null
+  },
+  {
+    "slug": "agent-crew",
+    "name": "Agent Crew",
+    "kind": "component",
+    "primary": "AgentCrew",
+    "exports": [],
+    "classic": "demo-lZbCv-Rs.js",
+    "clean": "demo.clean-Q7_9h-Pr.js"
+  },
+  {
+    "slug": "agent-finder",
+    "name": "Agent Finder",
+    "kind": "component",
+    "primary": "AgentFinder",
+    "exports": [],
+    "classic": "demo-DaVZH8Lr.js",
+    "clean": "demo.clean-V1GURW0n.js"
+  },
+  {
+    "slug": "agent-flame-graph",
+    "name": "Agent Flame Graph",
+    "kind": "component",
+    "primary": "AgentFlameGraph",
+    "exports": [],
+    "classic": "demo-BNeNAoGs.js",
+    "clean": "demo.clean-CQLuqboZ.js"
+  },
+  {
+    "slug": "agent-metro-map",
+    "name": "Agent Metro Map",
+    "kind": "component",
+    "primary": "AgentMetroMap",
+    "exports": [],
+    "classic": "demo-CFa-mLvx.js",
+    "clean": "demo.clean-C3Tqfk7u.js"
+  },
+  {
+    "slug": "agent-org-chart",
+    "name": "Agent Org Chart",
+    "kind": "component",
+    "primary": "AgentOrgChart",
+    "exports": [],
+    "classic": "demo-DxIjvYLy.js",
+    "clean": "demo.clean-BlhKhocV.js"
+  },
+  {
+    "slug": "agent-overlap-map",
+    "name": "Agent Overlap Map",
+    "kind": "component",
+    "primary": "AgentOverlapMap",
+    "exports": [],
+    "classic": "demo-B005nSoP.js",
+    "clean": "demo.clean-VMgrY44L.js"
+  },
+  {
+    "slug": "agent-router",
+    "name": "Agent Router",
+    "kind": "component",
+    "primary": "AgentRouter",
+    "exports": [],
+    "classic": "demo-DlGFAFMC.js",
+    "clean": "demo.clean-B_Y-iQuY.js"
+  },
+  {
+    "slug": "agent-sequence",
+    "name": "Agent Sequence",
+    "kind": "component",
+    "primary": "AgentSequence",
+    "exports": [],
+    "classic": "demo-9z739LeJ.js",
+    "clean": "demo.clean-BkBpThLA.js"
+  },
+  {
+    "slug": "agent-state-machine",
+    "name": "Agent State Machine",
+    "kind": "component",
+    "primary": "AgentStateMachine",
+    "exports": [],
+    "classic": "demo-D2k9K2Rw.js",
+    "clean": "demo.clean-2Ds51c6T.js"
+  },
+  {
+    "slug": "agent-timing",
+    "name": "Agent Timing",
+    "kind": "component",
+    "primary": "AgentTiming",
+    "exports": [],
+    "classic": "demo-BRzxsnRP.js",
+    "clean": "demo.clean-CajQ3ENT.js"
+  },
+  {
+    "slug": "agent-workbench",
+    "name": "Agent Workbench",
+    "kind": "component",
+    "primary": "AgentWorkbench",
+    "exports": [],
+    "classic": "demo-CaYO5kfN.js",
+    "clean": "demo.clean-CEOG9ya4.js"
+  },
+  {
+    "slug": "avatar",
+    "name": "Avatar",
+    "kind": "component",
+    "primary": "Avatar",
+    "exports": [],
+    "classic": "demo-Dp5skpvB.js",
+    "clean": "demo.clean-CHGsLT9s.js"
+  },
+  {
+    "slug": "badge",
+    "name": "Badge",
+    "kind": "component",
+    "primary": "Badge",
+    "exports": [],
+    "classic": "demo-B-Aun7tV.js",
+    "clean": "demo.clean-ISZMbrOo.js"
+  },
+  {
+    "slug": "breadcrumb",
+    "name": "Breadcrumb",
+    "kind": "component",
+    "primary": "Breadcrumb",
+    "exports": [],
+    "classic": "demo-CHlVxXsF.js",
+    "clean": "demo.clean-BiMT4v6i.js"
+  },
+  {
+    "slug": "card",
+    "name": "Card",
+    "kind": "component",
+    "primary": "Card",
+    "exports": [],
+    "classic": "demo-DV0WZcIO.js",
+    "clean": "demo.clean-YCX85hGs.js"
+  },
+  {
+    "slug": "code-block",
+    "name": "Code Block",
+    "kind": "component",
+    "primary": "CodeBlock",
+    "exports": [],
+    "classic": "demo-wheOymV_.js",
+    "clean": "demo.clean-M--rMLT9.js"
+  },
+  {
+    "slug": "color-picker",
+    "name": "Color Picker",
+    "kind": "component",
+    "primary": "ColorPicker",
+    "exports": [],
+    "classic": "demo-KRqC-nm4.js",
+    "clean": "demo.clean-DPekUcFi.js"
+  },
+  {
+    "slug": "commit-trail",
+    "name": "Commit Trail",
+    "kind": "component",
+    "primary": "CommitTrail",
+    "exports": [],
+    "classic": "demo-DNPMxsDf.js",
+    "clean": "demo.clean-Dd7STahr.js"
+  },
+  {
+    "slug": "context-compaction",
+    "name": "Context Compaction",
+    "kind": "component",
+    "primary": "ContextCompaction",
+    "exports": [],
+    "classic": "demo-DaCVkhA1.js",
+    "clean": "demo.clean-CcgYFDL7.js"
+  },
+  {
+    "slug": "context-menu",
+    "name": "Context Menu",
+    "kind": "component",
+    "primary": "ContextMenu",
+    "exports": [],
+    "classic": "demo-DYuTo_vt.js",
+    "clean": "demo.clean-BSmemRj8.js"
+  },
+  {
+    "slug": "critical-path",
+    "name": "Critical Path",
+    "kind": "component",
+    "primary": "CriticalPath",
+    "exports": [],
+    "classic": "demo-CHGCJad1.js",
+    "clean": "demo.clean-BLXghsKd.js"
+  },
+  {
+    "slug": "date-picker",
+    "name": "Date Picker",
+    "kind": "component",
+    "primary": "DatePicker",
+    "exports": [],
+    "classic": "demo-D_WQ8Roe.js",
+    "clean": "demo.clean-C1uuQpjv.js"
+  },
+  {
+    "slug": "decision-table",
+    "name": "Decision Table",
+    "kind": "component",
+    "primary": "DecisionTable",
+    "exports": [],
+    "classic": "demo-GvUZ3R60.js",
+    "clean": "demo.clean-Do5vsUO2.js"
+  },
+  {
+    "slug": "deep-research-progress",
+    "name": "Deep Research Progress",
+    "kind": "component",
+    "primary": "DeepResearchProgress",
+    "exports": [],
+    "classic": "demo-yAhVnJJV.js",
+    "clean": "demo.clean-3KLYeFE-.js"
+  },
+  {
+    "slug": "diff-timeline",
+    "name": "Diff Timeline",
+    "kind": "component",
+    "primary": "DiffTimeline",
+    "exports": [],
+    "classic": "demo-C8aPsNxN.js",
+    "clean": "demo.clean-BKYN534v.js"
+  },
+  {
+    "slug": "dropdown-menu",
+    "name": "Dropdown Menu",
+    "kind": "component",
+    "primary": "DropdownMenu",
+    "exports": [],
+    "classic": "demo-B6XdbvyJ.js",
+    "clean": "demo.clean-DSVVa_jC.js"
+  },
+  {
+    "slug": "empty-state",
+    "name": "Empty State",
+    "kind": "component",
+    "primary": "EmptyState",
+    "exports": [],
+    "classic": "demo-Bm9qyXx4.js",
+    "clean": "demo.clean-WWQvJiPH.js"
+  },
+  {
+    "slug": "flow-builder",
+    "name": "Flow Builder",
+    "kind": "component",
+    "primary": "FlowBuilder",
+    "exports": [],
+    "classic": "demo-D3OTIsqA.js",
+    "clean": "demo.clean-DKotwxUj.js"
+  },
+  {
+    "slug": "form-field",
+    "name": "Form Field",
+    "kind": "component",
+    "primary": "FormField",
+    "exports": [],
+    "classic": "demo-DrydDvcV.js",
+    "clean": "demo.clean-BXKBP9Jo.js"
+  },
+  {
+    "slug": "guardrail-funnel",
+    "name": "Guardrail Funnel",
+    "kind": "component",
+    "primary": "GuardrailFunnel",
+    "exports": [],
+    "classic": "demo-C_TE7_st.js",
+    "clean": "demo.clean-vF3BPzvb.js"
+  },
+  {
+    "slug": "handoff-swimlanes",
+    "name": "Handoff Swimlanes",
+    "kind": "component",
+    "primary": "HandoffSwimlanes",
+    "exports": [],
+    "classic": "demo-CRscjwdB.js",
+    "clean": "demo.clean-DOLcyoER.js"
+  },
+  {
+    "slug": "hover-card",
+    "name": "Hover Card",
+    "kind": "component",
+    "primary": "HoverCard",
+    "exports": [],
+    "classic": "demo-p4_FSWM3.js",
+    "clean": "demo.clean-CDtASK-U.js"
+  },
+  {
+    "slug": "icon-button",
+    "name": "Icon Button",
+    "kind": "component",
+    "primary": "IconButton",
+    "exports": [],
+    "classic": "demo-CSwlCNIp.js",
+    "clean": "demo.clean-CO73jld7.js"
+  },
+  {
+    "slug": "kbd",
+    "name": "Kbd",
+    "kind": "component",
+    "primary": "KbdComponent",
+    "exports": [],
+    "classic": "demo-DkmkgHxi.js",
+    "clean": "demo.clean-BJH90R9w.js"
+  },
+  {
+    "slug": "memory-graph",
+    "name": "Memory Graph",
+    "kind": "component",
+    "primary": "MemoryGraph",
+    "exports": [],
+    "classic": "demo-DwONT35x.js",
+    "clean": "demo.clean-DFHT9P3x.js"
+  },
+  {
+    "slug": "metering-chart",
+    "name": "Metering Chart",
+    "kind": "component",
+    "primary": "MeteringChart",
+    "exports": [],
+    "classic": "demo-CjJowgsA.js",
+    "clean": "demo.clean-C1szQWsG.js"
+  },
+  {
+    "slug": "model-router",
+    "name": "Model Router",
+    "kind": "component",
+    "primary": "ModelRouter",
+    "exports": [],
+    "classic": "demo-Bdg3A2D9.js",
+    "clean": "demo.clean-DwUM3Nfm.js"
+  },
+  {
+    "slug": "model-usage",
+    "name": "Model Usage",
+    "kind": "component",
+    "primary": "ModelUsage",
+    "exports": [],
+    "classic": "demo-DNW3LtAT.js",
+    "clean": "demo.clean-X0rK2bUe.js"
+  },
+  {
+    "slug": "number-input",
+    "name": "Number Input",
+    "kind": "component",
+    "primary": "NumberInput",
+    "exports": [],
+    "classic": "demo--DSdjfyl.js",
+    "clean": "demo.clean-B8fY1ijK.js"
+  },
+  {
+    "slug": "pagination",
+    "name": "Pagination",
+    "kind": "component",
+    "primary": "Pagination",
+    "exports": [],
+    "classic": "demo-0F54kGKC.js",
+    "clean": "demo.clean-RO8Uws00.js"
+  },
+  {
+    "slug": "popover",
+    "name": "Popover",
+    "kind": "component",
+    "primary": "Popover",
+    "exports": [],
+    "classic": "demo-Bw6x4_EQ.js",
+    "clean": "demo.clean-aML84I0s.js"
+  },
+  {
+    "slug": "rate-limit-planner",
+    "name": "Rate Limit Planner",
+    "kind": "component",
+    "primary": "RateLimitPlanner",
+    "exports": [],
+    "classic": "demo-CLCKgxcO.js",
+    "clean": "demo.clean-Cj3SBjCF.js"
+  },
+  {
+    "slug": "rating",
+    "name": "Rating",
+    "kind": "component",
+    "primary": "Rating",
+    "exports": [],
+    "classic": "demo-BjKuV82O.js",
+    "clean": "demo.clean-CXJA99Sq.js"
+  },
+  {
+    "slug": "reasoning-summary",
+    "name": "Reasoning Summary",
+    "kind": "component",
+    "primary": "ReasoningSummary",
+    "exports": [],
+    "classic": "demo-BLHwVLv5.js",
+    "clean": "demo.clean-DokRAOli.js"
+  },
+  {
+    "slug": "repo-map",
+    "name": "Repo Map",
+    "kind": "component",
+    "primary": "RepoMap",
+    "exports": [],
+    "classic": "demo-BXjpAry2.js",
+    "clean": "demo.clean-DDvYUMTx.js"
+  },
+  {
+    "slug": "resizable",
+    "name": "Resizable",
+    "kind": "component",
+    "primary": "Resizable",
+    "exports": [],
+    "classic": "demo-BRQQRHub.js",
+    "clean": "demo.clean-Cfaw_vgI.js"
+  },
+  {
+    "slug": "response-stream",
+    "name": "Response Stream",
+    "kind": "component",
+    "primary": "ResponseStream",
+    "exports": [],
+    "classic": "demo-Ug_jCzaJ.js",
+    "clean": "demo.clean-Bwe4E76O.js"
+  },
+  {
+    "slug": "run-controls",
+    "name": "Run Controls",
+    "kind": "component",
+    "primary": "RunControls",
+    "exports": [],
+    "classic": "demo--nLuDG9D.js",
+    "clean": "demo.clean-CT3k--YW.js"
+  },
+  {
+    "slug": "scroll-area",
+    "name": "Scroll Area",
+    "kind": "component",
+    "primary": "ScrollArea",
+    "exports": [],
+    "classic": "demo-CtUNmYee.js",
+    "clean": "demo.clean-BEXLseac.js"
+  },
+  {
+    "slug": "separator",
+    "name": "Separator",
+    "kind": "component",
+    "primary": "Separator",
+    "exports": [],
+    "classic": "demo-BWkjcrF0.js",
+    "clean": "demo.clean-BRsAlw8A.js"
+  },
+  {
+    "slug": "skeleton",
+    "name": "Skeleton",
+    "kind": "component",
+    "primary": "SkeletonComponent",
+    "exports": [],
+    "classic": "demo-CENTcG8n.js",
+    "clean": "demo.clean-CdVPxKrg.js"
+  },
+  {
+    "slug": "spinner",
+    "name": "Spinner",
+    "kind": "component",
+    "primary": "Spinner",
+    "exports": [],
+    "classic": "demo-Oj6-Vriq.js",
+    "clean": "demo.clean-BkF0DNix.js"
+  },
+  {
+    "slug": "stat-card",
+    "name": "Stat Card",
+    "kind": "component",
+    "primary": "StatCard",
+    "exports": [],
+    "classic": "demo-CYCNM9qc.js",
+    "clean": "demo.clean-D9MKPYW6.js"
+  },
+  {
+    "slug": "time-picker",
+    "name": "Time Picker",
+    "kind": "component",
+    "primary": "TimePicker",
+    "exports": [],
+    "classic": "demo-CGfuytqq.js",
+    "clean": "demo.clean-DqBCqS-2.js"
+  },
+  {
+    "slug": "toggle-group",
+    "name": "Toggle Group",
+    "kind": "component",
+    "primary": "ToggleGroup",
+    "exports": [],
+    "classic": "demo-BQOLyAIE.js",
+    "clean": "demo.clean-BAlqqqm8.js"
+  },
+  {
+    "slug": "token-flow",
+    "name": "Token Flow",
+    "kind": "component",
+    "primary": "TokenFlow",
+    "exports": [],
+    "classic": "demo-CdSXD924.js",
+    "clean": "demo.clean-CqAuZVMU.js"
+  },
+  {
+    "slug": "tool-calls-network",
+    "name": "Tool Calls Network",
+    "kind": "component",
+    "primary": "ToolCallsNetwork",
+    "exports": [],
+    "classic": "demo-DXzW8_C6.js",
+    "clean": "demo.clean-CsmH_ztR.js"
+  },
+  {
+    "slug": "tooltip",
+    "name": "Tooltip",
+    "kind": "component",
+    "primary": "Tooltip",
+    "exports": [],
+    "classic": "demo-DhiMDdN9.js",
+    "clean": "demo.clean-BpjRMEG8.js"
+  },
+  {
+    "slug": "tree-view",
+    "name": "Tree View",
+    "kind": "component",
+    "primary": "TreeView",
+    "exports": [],
+    "classic": "demo-C_rJfWhP.js",
+    "clean": "demo.clean-B-Y4DjQ9.js"
+  },
+  {
+    "slug": "trend-chart",
+    "name": "Trend Chart",
+    "kind": "component",
+    "primary": "TrendChart",
+    "exports": [],
+    "classic": "demo-Dr4Grdlp.js",
+    "clean": "demo.clean-CvMsWE4L.js"
+  },
+  {
+    "slug": "voice-session",
+    "name": "Voice Session",
+    "kind": "component",
+    "primary": "VoiceSession",
+    "exports": [],
+    "classic": "demo-Cw-LUty7.js",
+    "clean": "demo.clean-5-rlIhft.js"
+  },
+  {
+    "slug": "revenue-chat",
+    "name": "Revenue Chat",
+    "kind": "block",
+    "primary": "RevenueChat",
+    "exports": [],
+    "classic": "demo-BPb-iS24.js",
+    "clean": null
+  },
+  {
+    "slug": "model-menu",
+    "name": "Model Menu",
+    "kind": "illustration",
+    "primary": "ModelMenu",
+    "exports": [],
+    "classic": "demo-CQKLr5Xz.js",
+    "clean": null
+  },
+  {
+    "slug": "model-orbit",
+    "name": "Model Orbit",
+    "kind": "illustration",
+    "primary": "ModelOrbit",
+    "exports": [],
+    "classic": "demo-CEc8RzYc.js",
+    "clean": null
+  },
+  {
+    "slug": "progress-pill",
+    "name": "Progress Pill",
+    "kind": "illustration",
+    "primary": "ProgressPill",
+    "exports": [],
+    "classic": "demo-k3gcwYCx.js",
+    "clean": null
+  },
+  {
+    "slug": "voice-capture",
+    "name": "Voice Capture",
+    "kind": "illustration",
+    "primary": "VoiceCapture",
+    "exports": [],
+    "classic": "demo-Bj4qMehK.js",
+    "clean": null
+  },
+  {
+    "slug": "agent-analytics",
+    "name": "Agent / Model Usage",
+    "kind": "screen",
+    "primary": "AgentAnalytics",
+    "exports": [],
+    "classic": "demo-GgwWi3z2.js",
+    "clean": null
+  },
+  {
+    "slug": "agent-inbox-board",
+    "name": "Agent / Inbox Board",
+    "kind": "screen",
+    "primary": "AgentInboxBoard",
+    "exports": [],
+    "classic": "demo-CSw_oVHQ.js",
+    "clean": null
+  },
+  {
+    "slug": "agent-run-detail",
+    "name": "Agent / Run Detail",
+    "kind": "screen",
+    "primary": "AgentRunDetail",
+    "exports": [],
+    "classic": "demo-VmoJ8rGd.js",
+    "clean": null
+  },
+  {
+    "slug": "agent-skills",
+    "name": "Agent / Skills",
+    "kind": "screen",
+    "primary": "AgentSkills",
+    "exports": [],
+    "classic": "demo-CCK3aPFV.js",
+    "clean": null
+  },
+  {
+    "slug": "agent-tool-calls",
+    "name": "Agent / Tool Calls",
+    "kind": "screen",
+    "primary": "AgentToolCalls",
+    "exports": [],
+    "classic": "demo-CqL5dhK-.js",
+    "clean": null
+  },
+  {
+    "slug": "agents",
+    "name": "Agent / Agents",
+    "kind": "screen",
+    "primary": "Agents",
+    "exports": [],
+    "classic": "demo-BBDy08AB.js",
+    "clean": null
+  },
+  {
+    "slug": "ai-chat-agents",
+    "name": "AI Chat / Agent Run",
+    "kind": "screen",
+    "primary": "AIChatAgents",
+    "exports": [],
+    "classic": "demo-Bh9cxC9x.js",
+    "clean": null
+  },
+  {
+    "slug": "ai-chat-revenue",
+    "name": "AI Chat / Revenue Analyst",
+    "kind": "screen",
+    "primary": "AIChatRevenue",
+    "exports": [],
+    "classic": "demo-CE3kiuXn.js",
+    "clean": null
+  },
+  {
+    "slug": "ai-chat-spend",
+    "name": "AI Chat / Spend Planner",
+    "kind": "screen",
+    "primary": "AIChatSpend",
+    "exports": [],
+    "classic": "demo-Dmo7ZZuS.js",
+    "clean": null
+  },
+  {
+    "slug": "brand-regions",
+    "name": "AI Search / Regions",
+    "kind": "screen",
+    "primary": "BrandRegions",
+    "exports": [],
+    "classic": "demo-CEPcqM4C.js",
+    "clean": null
+  },
+  {
+    "slug": "prompt-explorer",
+    "name": "AI Search / Prompt Explorer",
+    "kind": "screen",
+    "primary": "PromptExplorer",
+    "exports": [],
+    "classic": "demo-CCY3rkmG.js",
     "clean": null
   }
 ]

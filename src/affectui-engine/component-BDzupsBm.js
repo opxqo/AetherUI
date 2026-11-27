@@ -1,0 +1,1 @@
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { DataTable, DataTableRaw, DataTableDemo, TextColumnIcon, TagColumnIcon, type DataTableProps } from \"@aether-ui/react/ui/data-table\";\nexport { default } from \"@aether-ui/react/ui/data-table\";\n";export{e as default};

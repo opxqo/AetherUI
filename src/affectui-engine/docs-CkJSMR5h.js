@@ -1,0 +1,26 @@
+var e={requirements:[`React 19`],whenToUse:[`Showing what fills an agent's context during a long run – and what happens when it compacts`,`Making auto-compaction visible: which entries went into the summary and how much it saved`,`A side panel next to an agent chat or a coding agent's log`],whenNotToUse:[`What fills the context by category, with files and tools to remove – use Context Window`,`How a run's tokens and cost add up step by step – use Cost Waterfall`,`What an agent remembers across runs – use Memory Panel`],usage:`import { ContextCompaction, type ContextEntry } from "@/components/ui/context-compaction";
+
+const entries: ContextEntry[] = [
+  { id: "sys", kind: "system", label: "System prompt", tokens: 3200 },
+  { id: "tools", kind: "tools", label: "14 tool definitions", tokens: 9800 },
+  { id: "u1", kind: "user", label: "The cart total is off by a cent", tokens: 400 },
+  { id: "f1", kind: "file", label: "src/cart/cart.ts", tokens: 18400 },
+  { id: "t1", kind: "tool", label: "run_tests · 48 tests", tokens: 26300 },
+];
+
+export function Context() {
+  return <ContextCompaction title="Fix the cart total" model="Claude Sonnet" entries={entries} limit={200_000} />;
+}`,examples:[{title:`Compacting`,code:`// 1. Mark what goes – those rows and slices shimmer
+setCompacting(ids);
+
+// 2. When the summary is ready, put it in their place with replaces – they fold into it
+setEntries((list) => {
+  const at = list.findIndex((e) => ids.includes(e.id));
+  const kept = list.filter((e) => !ids.includes(e.id));
+  kept.splice(at, 0, { id: "sum1", kind: "summary", label: "Summary – bug found and fixed", tokens: 4400, replaces: ids });
+  return kept;
+});
+setCompacting([]);
+
+<ContextCompaction entries={entries} limit={200_000} compacting={compacting} onCompact={compactNow} />`},{title:`A summary loaded later`,code:`// Without the entries it replaced on screen, give it before and count yourself
+{ id: "sum1", kind: "summary", label: "Earlier work", tokens: 4400, before: 146200, count: 12 }`}],props:[{name:`entries`,type:`ContextEntry[]`,description:`What sits in the window, in order – { id, kind, label, tokens, replaces?, before?, count?, apps?, total? }. kind is system, tools, user, assistant, tool, file or summary. apps – { name, path?, icon?, color?, tile? } – shows up to three overlapping logo tiles and +N for the rest of total; path is a one-color logo on a 24 grid, icon any node (a multi-color logo, a glyph)`},{name:`limit`,type:`number`,description:`The window's size in tokens`},{name:`threshold`,type:`number`,description:`Share of the limit where it compacts on its own – the dashed mark; from there the percentage turns amber. Default 0.8`},{name:`compacting`,type:`string[]`,description:`Ids of the entries being compacted right now – they shimmer, and the bar says Compacting`},{name:`title`,type:`string`,description:`The name in the bar – default Context`},{name:`model`,type:`string`,description:`A small tag beside the title, e.g. the model`},{name:`onCompact`,type:`() => void`,description:`Shows the last row with the colors and a Compact now button`},{name:`rows`,type:`number`,description:`Rows the list shows before it scrolls – default 7`},{name:`className`,type:`string`,description:`Extra class on the root – set the color variables on it, e.g. --ui-cpx-k-file`}],keyboard:[{keys:[`Tab`],description:`One stop for the list, then Compact now`},{keys:[`↑`,`↓`],description:`The entry before or after – its slice lights up, a summary or a row with apps shows its card`},{keys:[`Enter`,`Space`],description:`Keeps a row's card open; Esc closes it`},{keys:[`Home`,`End`],description:`The first or the newest entry`},{keys:[`Space`,`Enter`],description:`Compact now, on the button`}],accessibility:[`The bar is a meter – "148K of 200K tokens"`,`Every entry reads its kind, what it is and its tokens – a summary also what it was before`,`When a summary has folded its entries, a polite live region says how many and from how much to how much`,`A row with apps or a summary opens a card on hover, focus or click – every app it brings in, or the entries the summary holds with their sizes`,`Focus rings show for the keyboard only (:focus-visible)`],motion:[`A new entry slides in at the bottom and its slice grows in the bar`,`Entries being compacted shimmer, in the list and in the bar`,`Folding: the rows slide up into the summary and fade, their slices squeeze together and shrink to its size, the numbers follow – worked out from the clock, so it stays right whatever the frame rate`,`With prefers-reduced-motion nothing moves – the summary simply takes their place`],responsive:[`The bar and the rows fit the width; labels shorten with an ellipsis`,`Narrow: the colors in the last row and the before-numbers on summaries go`,`Dark mode built in: switches when an ancestor (usually <html>) has the class dark or data-theme="dark"`],aiNotes:[`Keep ids stable – a summary only folds entries whose ids it lists in replaces and that were on screen before it`,`Put the summary where the first replaced entry was, so the rows fold upward into it`,`System prompt and tool definitions usually stay – leave them out of replaces`],related:[`context-window`,`cost-waterfall`,`memory-panel`,`agent-timing`]};export{e as docs};

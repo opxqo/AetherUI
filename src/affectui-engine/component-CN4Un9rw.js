@@ -1,0 +1,1 @@
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { DatePicker, DatePickerRaw, DatePickerDemo, type DatePickerProps } from \"@aether-ui/react/ui/date-picker\";\nexport { default } from \"@aether-ui/react/ui/date-picker\";\n";export{e as default};

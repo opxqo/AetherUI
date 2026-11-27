@@ -1,0 +1,1 @@
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { NumberInput, NumberInputRaw, NumberInputDemo, type NumberInputProps } from \"@aether-ui/react/ui/number-input\";\nexport { default } from \"@aether-ui/react/ui/number-input\";\n";export{e as default};

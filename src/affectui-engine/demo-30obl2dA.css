@@ -1,0 +1,1 @@
+.codeb-demo{gap:12px;width:100%;min-width:0;max-width:480px;margin:0 auto;display:grid}.stage:has(.codeb-demo){height:460px;padding:40px 24px}@media (width<=560px){.stage:has(.codeb-demo){padding:56px 12px 24px}}.card__preview .codeb-demo{zoom:.6;width:480px;max-width:none}

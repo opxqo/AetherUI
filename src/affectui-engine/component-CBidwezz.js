@@ -1,0 +1,1 @@
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { AgentCursors, AgentCursorsRaw, AgentCursorsDemo, acceptSuggestion, type AgentCursorsProps } from \"@aether-ui/react/ui/agent-cursors\";\nexport { default } from \"@aether-ui/react/ui/agent-cursors\";\n";export{e as default};

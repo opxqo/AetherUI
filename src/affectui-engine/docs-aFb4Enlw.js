@@ -1,0 +1,26 @@
+var e={requirements:[`React 19`],whenToUse:[`A live voice call with an agent – support lines, phone agents, voice assistants in your app`,`Showing who speaks, how long the agent takes to answer and what it says, word by word`,`Watching voice-to-voice latency per turn against a budget – where the time goes and the P50 of the call`],whenNotToUse:[`A text chat – use Response Stream for the answer, Chat Composer for the input`,`Monitoring many calls at once – this is one call`],usage:`import { VoiceSession } from "@/components/ui/voice-session";
+
+export function Call({ turns, status, levels }) {
+  return (
+    <VoiceSession
+      agent={{ id: "atlas", name: "Atlas" }}
+      subtitle="Billing support"
+      personName="Maya"
+      status={status} // "connecting" | "listening" | "thinking" | "speaking" | "ended"
+      turns={turns}
+      levels={levels} // { person: 0.4, agent: 0 } – from your audio analyser
+      startedAt={callStart}
+      onBargeIn={() => call.interrupt()}
+    />
+  );
+}`,examples:[{title:`An agent turn while it speaks, with where the time went`,code:`{
+  id: "a2",
+  speaker: "agent",
+  text: "Refunds usually land in three to five business days.",
+  spoken: 24, // characters said so far – the rest stays faint
+  latency: [
+    { label: "Transcribe", ms: 80 },
+    { label: "Model", ms: 560 },
+    { label: "Voice", ms: 170 },
+  ],
+}`},{title:`Cut off by the person`,code:`{ id: "a2", speaker: "agent", text, spoken: 61, interrupted: true }`}],props:[{name:`agent`,type:`{ id, name, color? }`,description:`Who is on the call – its pixel mark is drawn from the id, its voice in color (blue by default)`},{name:`title`,type:`string`,default:`agent.name`,description:`Heading of the card`},{name:`subtitle`,type:`string`,description:`What the call is about, next to the heading`},{name:`personName`,type:`string`,default:`"You"`,description:`The person's name on their lane and in the transcript`},{name:`personAvatar`,type:`string`,description:`The person's photo before their name – their initial in a circle without one; the agent always shows its pixel mark`},{name:`status`,type:`"connecting" | "listening" | "thinking" | "speaking" | "ended"`,description:`Where the call is – the badge, the mark, the lanes and the big number follow it`},{name:`turns`,type:`VoiceTurn[]`,description:`{ id, speaker, text, spoken?, interrupted?, responseMs?, latency? } – oldest first; the last exchange is the transcript, every agent turn counts toward the P50`},{name:`levels`,type:`{ person?, agent? }`,description:`How loud each side is right now, 0 to 1 – sampled every 90ms into the lanes`},{name:`initialLevels`,type:`{ person?, agent? }[]`,description:`The last seconds before the card opened, one entry per 90ms – the lanes start filled, e.g. when a call is reopened`},{name:`startedAt`,type:`number`,description:`Date.now() when the call started – the footer counts from here`},{name:`budgetMs`,type:`number`,default:`800`,description:`Voice to voice above this is over budget: a red badge and a red pause`},{name:`paused`,type:`boolean`,default:`false`,description:`The lanes stand still and the call time stops`},{name:`onPauseChange`,type:`(paused: boolean) => void`,description:`Pause / Resume`},{name:`onBargeIn`,type:`() => void`,description:`Barge in – take over from the agent`},{name:`settings`,type:`VoiceSettingsSection[]`,description:`{ title?, items: { id, label, icon?, checked?, onSelect? }[] }[] – what the settings icon opens; items with checked show a check and keep the menu open`},{name:`showTranscript`,type:`boolean`,default:`true`,description:`The words of the turn above the lanes`},{name:`className`,type:`string`,description:`Extra class on the card`}],keyboard:[{keys:[`Tab`],description:`Move through the settings icon, the pause labels, the latency parts (each highlights its slice), Pause and Barge in`},{keys:[`Enter`,`Space`],description:`Press a button, open the settings or pick an item`},{keys:[`↑`,`↓`,`Home`,`End`],description:`Move through the settings menu`},{keys:[`Esc`],description:`Close the settings menu – focus goes back to its icon`}],accessibility:[`Each turn is read out once it is over, never word by word; status changes are announced by the badge`,`Every pause label is a button whose name says how long the agent took and where the time went`,`Pause is a toggle button (aria-pressed); the lanes are decoration and hidden, the latency bar carries its numbers as a label`],motion:[`Each 90ms a new bar grows in from the line over about a quarter second and the lanes glide left; while the agent thinks a blue shimmer runs along its lane and the big number counts`,`The agent's mark twinkles while it thinks or speaks; words firm up from faint to ink as they are spoken`,`Reduced motion: bars appear at full height, the lanes step instead of gliding, no shimmer or twinkle`],responsive:[`The card keeps its height – each transcript line keeps its newest two rows, the legend reserves its row while measuring`,`Below 380px the names move above their lines, the subtitle steps aside and the legend wraps`,`Dark mode built in: switches when an ancestor (usually <html>) has the class dark or data-theme="dark"`],related:[`response-stream`,`thinking-state`,`chat-composer`,`metering-chart`]};export{e as docs};

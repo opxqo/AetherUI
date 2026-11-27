@@ -1,1 +1,1 @@
-var e=``;export{e as default};
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { RateLimitPlanner, RateLimitPlannerRaw, RateLimitPlannerDemo, type RateLimitPlannerProps } from \"@aether-ui/react/ui/rate-limit-planner\";\nexport { default } from \"@aether-ui/react/ui/rate-limit-planner\";\n";export{e as default};

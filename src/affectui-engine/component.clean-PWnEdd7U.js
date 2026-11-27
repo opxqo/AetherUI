@@ -1,0 +1,1 @@
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { Breadcrumb, BreadcrumbRaw, BreadcrumbDemo, type BreadcrumbProps } from \"@aether-ui/react/ui/clean/breadcrumb\";\nexport { default } from \"@aether-ui/react/ui/clean/breadcrumb\";\n";export{e as default};

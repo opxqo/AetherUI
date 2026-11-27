@@ -1,0 +1,1 @@
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { CitedAnswer, CitedAnswerRaw, CitedAnswerDemo, type CitedAnswerProps } from \"@aether-ui/react/ui/cited-answer\";\nexport { default } from \"@aether-ui/react/ui/cited-answer\";\n";export{e as default};

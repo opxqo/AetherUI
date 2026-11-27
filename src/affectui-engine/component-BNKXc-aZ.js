@@ -1,0 +1,1 @@
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { TreeView, TreeViewRaw, TreeViewDemo, type TreeViewProps } from \"@aether-ui/react/ui/tree-view\";\nexport { default } from \"@aether-ui/react/ui/tree-view\";\n";export{e as default};

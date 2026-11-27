@@ -1,4 +1,4 @@
-import { g as ScreenFullContext } from "./index-0fpbu-ki.js";
+import { g as ScreenFullContext } from "./index-aucBiVQ_.js";
 
 export const SCREEN_WIDTH = 1440;
 export { ScreenFullContext };

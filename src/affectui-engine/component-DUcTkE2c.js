@@ -1,1 +1,1 @@
-var e=``;export{e as default};
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { ModelRouter, ModelRouterRaw, ModelRouterDemo, type ModelRouterProps } from \"@aether-ui/react/ui/model-router\";\nexport { default } from \"@aether-ui/react/ui/model-router\";\n";export{e as default};

@@ -1,1 +1,1 @@
-var e=``;export{e as default};
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { HandoffSwimlanes, HandoffSwimlanesRaw, HandoffSwimlanesDemo, type HandoffSwimlanesProps } from \"@aether-ui/react/ui/handoff-swimlanes\";\nexport { default } from \"@aether-ui/react/ui/handoff-swimlanes\";\n";export{e as default};

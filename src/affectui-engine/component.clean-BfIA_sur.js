@@ -1,1 +1,1 @@
-var e=``;export{e as default};
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { CompactBreakdown, CompactBreakdownRaw, CompactBreakdownDemo, type CompactBreakdownProps } from \"@aether-ui/react/ui/clean/compact-breakdown\";\nexport { default } from \"@aether-ui/react/ui/clean/compact-breakdown\";\n";export{e as default};

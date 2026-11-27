@@ -1,0 +1,1 @@
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { BreakdownChart, BreakdownChartRaw, BreakdownChartDemo, type BreakdownChartProps } from \"@aether-ui/react/ui/breakdown-chart\";\nexport { default } from \"@aether-ui/react/ui/breakdown-chart\";\n";export{e as default};

@@ -10,8 +10,8 @@ import React, {
 import { AFFECTUI_CATALOG } from "../affectui-engine/catalog.js";
 import { ScreenFullContext } from "../affectui-engine/context.js";
 import { BRAND_CONFIG } from "../brand.config.js";
-import { DesignSystemPage } from "../affectui-engine/DesignSystemPage-BE6RKG9E.js";
-import { K as AUI_DESIGN_SYSTEM_PAGES, kt as AUI_TOKENS_LIST } from "../affectui-engine/index-0fpbu-ki.js";
+import { DesignSystemPage } from "../affectui-engine/DesignSystemPage-B_kAkqZd.js";
+import { K as AUI_DESIGN_SYSTEM_PAGES, jt as AUI_TOKENS_LIST } from "../affectui-engine/index-aucBiVQ_.js";
 import "./showcase.css";
 
 /* ============================================================================

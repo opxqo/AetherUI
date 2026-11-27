@@ -1,0 +1,1 @@
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { Spinner, SpinnerRaw, SpinnerDemo, type SpinnerProps } from \"@aether-ui/react/ui/clean/spinner\";\nexport { default } from \"@aether-ui/react/ui/clean/spinner\";\n";export{e as default};

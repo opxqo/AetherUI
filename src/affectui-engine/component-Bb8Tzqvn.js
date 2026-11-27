@@ -1,0 +1,1 @@
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { Combobox, ComboboxRaw, ComboboxDemo, type ComboboxProps } from \"@aether-ui/react/ui/combobox\";\nexport { default } from \"@aether-ui/react/ui/combobox\";\n";export{e as default};

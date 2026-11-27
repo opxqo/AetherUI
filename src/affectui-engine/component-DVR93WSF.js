@@ -1,0 +1,1 @@
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { Rating, RatingRaw, RatingDemo, type RatingProps } from \"@aether-ui/react/ui/rating\";\nexport { default } from \"@aether-ui/react/ui/rating\";\n";export{e as default};
