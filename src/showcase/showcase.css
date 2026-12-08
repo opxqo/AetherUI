@@ -998,6 +998,59 @@ html::-webkit-scrollbar-thumb:hover {
   color: #09090b;
 }
 
+/* Native AffectUI / Linear / Vercel restrained New micro-tag */
+.am-pill-tab--new:not([data-active="true"]) {
+  color: var(--pro-from, #dd0674);
+}
+.dark .am-pill-tab--new:not([data-active="true"]),
+[data-theme="dark"] .am-pill-tab--new:not([data-active="true"]) {
+  color: var(--pro-from, #f472b6);
+}
+.am-pill-tab__spark {
+  flex-shrink: 0;
+  opacity: 0.9;
+}
+.am-new-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 18px;
+  padding: 0 5.5px;
+  border-radius: 5px;
+  font-size: 10.5px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  flex-shrink: 0;
+  background-image:
+    linear-gradient(90deg, var(--pro-from, #dd0674), var(--pro-to, #5e3ee0)),
+    linear-gradient(var(--pro-bg, #fdf2f8), var(--pro-bg, #fdf2f8));
+  -webkit-background-clip: text, border-box;
+  background-clip: text, border-box;
+  color: transparent;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--pro-from, #dd0674) 18%, transparent);
+}
+.dark .am-new-tag,
+[data-theme="dark"] .am-new-tag {
+  background-image:
+    linear-gradient(90deg, var(--pro-from, #f472b6), var(--pro-to, #a78bfa)),
+    linear-gradient(var(--pro-bg, rgba(221, 6, 116, 0.14)), var(--pro-bg, rgba(221, 6, 116, 0.14)));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--pro-from, #f472b6) 22%, transparent);
+}
+.am-new-tag--detail {
+  height: 20px;
+  padding: 0 7px;
+  font-size: 11px;
+}
+.am-detail__added-date {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--am-muted-fg);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
 /* Preserve AffectUI native .card__stage > .card__preview contract inside SpotlightCard */
 .am-spotlight-stage .af-card__stage.card__stage {
   margin: 0;
@@ -1041,14 +1094,19 @@ html::-webkit-scrollbar-thumb:hover {
   text-overflow: ellipsis;
 }
 .am-card-footer__badge {
-  font-size: 10px;
+  font-size: 10.5px;
   font-weight: 500;
-  padding: 2px 7px;
-  border-radius: 9999px;
-  background: rgba(59, 130, 246, 0.12);
-  color: #60a5fa;
-  border: 1px solid rgba(59, 130, 246, 0.22);
+  height: 18px;
+  padding: 0 6px;
+  border-radius: 5px;
+  background: rgba(113, 113, 122, 0.1);
+  color: var(--am-muted-fg);
+  box-shadow: inset 0 0 0 1px rgba(113, 113, 122, 0.18);
   white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
 }
 .am-card-footer__desc {
   font-size: 13px;

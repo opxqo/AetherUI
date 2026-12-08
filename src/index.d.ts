@@ -1,5 +1,5 @@
 import * as React from "react";
-export interface CatalogItem { slug: string; name: string; kind: "component" | "screen" | "block" | "illustration" | "motion"; category: string; description: string; isPro: boolean; loadClassic: () => Promise<unknown>; loadClean?: () => Promise<unknown>; loadSource?: () => Promise<string>; loadCleanSource?: () => Promise<string>; loadDocs?: () => Promise<unknown>; loadCleanDocs?: () => Promise<unknown>; }
+export interface CatalogItem { slug: string; name: string; kind: "component" | "screen" | "block" | "illustration" | "motion"; category: string; description: string; isPro: boolean; isNew?: boolean; addedAt?: string; loadClassic: () => Promise<unknown>; loadClean?: () => Promise<unknown>; loadSource?: () => Promise<string>; loadCleanSource?: () => Promise<string>; loadDocs?: () => Promise<unknown>; loadCleanDocs?: () => Promise<unknown>; }
 export declare const AFFECTUI_CATALOG: CatalogItem[];
 export declare const AETHERUI_CATALOG: typeof AFFECTUI_CATALOG;
 export declare const ScreenFullContext: React.Context<boolean>;

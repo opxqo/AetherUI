@@ -1217,6 +1217,12 @@ export default {
 const CATALOG_TABS = [
   { id: "all", label: "All Elements", filter: () => true },
   {
+    id: "new",
+    label: "New",
+    isNewTab: true,
+    filter: (item) => Boolean(item.isNew),
+  },
+  {
     id: "chat-ai",
     label: "Chat & AI",
     filter: (item) =>
@@ -1713,17 +1719,28 @@ export default function AffectUIShowcase() {
   }, [activeTabObj]);
 
   const filteredItems = useMemo(() => {
-    return AFFECTUI_CATALOG.filter((item) => {
+    const matched = AFFECTUI_CATALOG.filter((item) => {
       if (!activeTabObj.filter(item)) return false;
       if (subCategory !== "all" && item.category !== subCategory) return false;
       return true;
+    });
+    return matched.sort((a, b) => {
+      if (Boolean(b.isNew) !== Boolean(a.isNew)) return b.isNew ? 1 : -1;
+      if (a.isNew && b.isNew) {
+        return (b.addedAt || "").localeCompare(a.addedAt || "");
+      }
+      return 0;
     });
   }, [activeTabObj, subCategory]);
 
   // Command Palette filtered results
   const cmdItems = useMemo(() => {
-    return AFFECTUI_CATALOG.filter((item) => {
-      if (cmdCategory !== "all" && item.kind !== cmdCategory) return false;
+    const matched = AFFECTUI_CATALOG.filter((item) => {
+      if (cmdCategory === "new") {
+        if (!item.isNew) return false;
+      } else if (cmdCategory !== "all" && item.kind !== cmdCategory) {
+        return false;
+      }
       if (cmdQuery.trim()) {
         const q = cmdQuery.toLowerCase().trim();
         return (
@@ -1734,7 +1751,15 @@ export default function AffectUIShowcase() {
         );
       }
       return true;
-    }).slice(0, 45);
+    });
+    matched.sort((a, b) => {
+      if (Boolean(b.isNew) !== Boolean(a.isNew)) return b.isNew ? 1 : -1;
+      if (a.isNew && b.isNew) {
+        return (b.addedAt || "").localeCompare(a.addedAt || "");
+      }
+      return 0;
+    });
+    return matched.slice(0, 45);
   }, [cmdCategory, cmdQuery]);
 
   const activeItem = useMemo(
@@ -2152,6 +2177,17 @@ export default function AffectUIShowcase() {
             <div className="am-detail__hero-bar">
               <h1 className="am-detail__title">
                 <span>{activeItem.name}</span>
+                {activeItem.isNew && (
+                  <span
+                    className="am-new-tag am-new-tag--detail"
+                    title={activeItem.addedAt ? `Added ${activeItem.addedAt}` : "New"}
+                  >
+                    New
+                  </span>
+                )}
+                {activeItem.isNew && activeItem.addedAt && (
+                  <span className="am-detail__added-date">{activeItem.addedAt}</span>
+                )}
                 {activeItem.loadClean && (
                   <span className="am-card-footer__badge">Classic &amp; Clean</span>
                 )}
@@ -2783,7 +2819,7 @@ export default function AffectUIShowcase() {
                         role="tab"
                         aria-selected={isSelected}
                         type="button"
-                        className="am-pill-tab"
+                        className={`am-pill-tab${tab.isNewTab ? " am-pill-tab--new" : ""}`}
                         data-active={isSelected}
                         onClick={() => {
                           triggerHaptic("light");
@@ -2791,6 +2827,18 @@ export default function AffectUIShowcase() {
                           setSubCategory("all");
                         }}
                       >
+                        {tab.isNewTab && (
+                          <svg
+                            className="am-pill-tab__spark"
+                            width="12"
+                            height="12"
+                            viewBox="0 0 16 16"
+                            fill="currentColor"
+                            aria-hidden="true"
+                          >
+                            <path d="M8 1.25c.28 0 .52.19.59.46l.93 3.45a2.5 2.5 0 0 0 1.32 1.32l3.45.93a.6.6 0 0 1 0 1.18l-3.45.93a2.5 2.5 0 0 0-1.32 1.32l-.93 3.45a.6.6 0 0 1-1.18 0l-.93-3.45a2.5 2.5 0 0 0-1.32-1.32l-3.45-.93a.6.6 0 0 1 0-1.18l3.45-.93a2.5 2.5 0 0 0 1.32-1.32l.93-3.45c.07-.27.31-.46.59-.46Z" />
+                          </svg>
+                        )}
                         <span>{tab.label}</span>
                         <span className="am-pill-tab__count">{tabCounts[tab.id]}</span>
                       </button>
@@ -2822,7 +2870,12 @@ export default function AffectUIShowcase() {
               {/* 4. Minimal Expanded Component Grid (SpotlightCard + Minimal Footer) */}
               <div
                 className="am-grid"
-                data-kind={catalogTab === "screens" ? "screen" : "default"}
+                data-kind={
+                  catalogTab === "screens" ||
+                  (catalogTab === "new" && subCategory === "App screens")
+                    ? "screen"
+                    : "default"
+                }
               >
                 {filteredItems.map((item, idx) => {
                   const isCopied = copiedSlug === item.slug;
@@ -2879,6 +2932,14 @@ export default function AffectUIShowcase() {
                         <div className="am-card-footer__info">
                           <div className="am-card-footer__title-row">
                             <h3 className="am-card-footer__title">{item.name}</h3>
+                            {item.isNew && (
+                              <span
+                                className="am-new-tag"
+                                title={item.addedAt ? `Added ${item.addedAt}` : "New"}
+                              >
+                                New
+                              </span>
+                            )}
                             {item.kind === "screen" && (
                               <span className="am-card-footer__badge">Screen</span>
                             )}
@@ -3076,7 +3137,8 @@ export default function AffectUIShowcase() {
 
             <div className="am-cmd-cats no-scrollbar">
               {[
-                { id: "all", label: "All (296)" },
+                { id: "all", label: `All (${AFFECTUI_CATALOG.length})` },
+                { id: "new", label: `New (${tabCounts.new || 0})` },
                 { id: "component", label: "Components" },
                 { id: "screen", label: "Screens" },
                 { id: "block", label: "Blocks" },
@@ -3121,6 +3183,9 @@ export default function AffectUIShowcase() {
                         <span style={{ fontWeight: 600, fontSize: 14, color: "var(--am-fg)" }}>
                           {item.name}
                         </span>
+                        {item.isNew && (
+                          <span className="am-new-tag">New</span>
+                        )}
                         <span
                           style={{
                             fontSize: 11,

@@ -85,6 +85,8 @@ while ((match = slugRegex.exec(indexCode)) !== null) {
   const loadDocs = block.match(/loadDocs:\(\)=>.*?import\(`\.\/([^`]+)`\)/)?.[1] || null;
   const loadCleanDocs = block.match(/clean:\{[\s\S]*?loadDocs:\(\)=>.*?import\(`\.\/([^`]+)`\)/)?.[1] || null;
   const isPro = /\bpro:!0\b/.test(block);
+  const addedMatch = block.match(/added:`([^`]+)`/);
+  const addedAt = addedMatch ? addedMatch[1].slice(0, 10) : null;
 
   const item = {
     slug,
@@ -93,6 +95,7 @@ while ((match = slugRegex.exec(indexCode)) !== null) {
     category,
     description,
     isPro,
+    addedAt,
     classicDemo,
     cleanDemo,
     loadSource,
@@ -407,6 +410,8 @@ if (addedItems.length > 0) {
         `    category: ${JSON.stringify(up.category)},`,
         `    description: ${JSON.stringify(up.description)},`,
         `    isPro: ${up.isPro ? "true" : "false"},`,
+        `    isNew: true,`,
+        ...(up.addedAt ? [`    addedAt: ${JSON.stringify(up.addedAt)},`] : []),
         `    loadClassic: () => import("./${up.classicDemo}")${up.cleanDemo || up.loadSource || up.loadDocs ? "," : ""}`,
       ];
       const optionals = [];
