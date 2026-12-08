@@ -1,0 +1,1 @@
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { AgentFleet, AgentFleetRaw, AgentFleetDemo, type AgentFleetProps } from \"@aether-ui/react/ui/agent-fleet\";\nexport { default } from \"@aether-ui/react/ui/agent-fleet\";\n";export{e as default};

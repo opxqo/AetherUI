@@ -1,0 +1,1 @@
+.agent-mode-demo{position:absolute;inset:0;overflow:hidden}.agent-mode-demo .ui-agmd{--ui-agmd-radius:0;min-width:0;min-height:0}.card__preview .agent-mode-demo .ui-agmd{zoom:.72}.card__preview:hover .agent-mode-demo .ui-agmd .ui-agmd__cursor{transform:none}.stage:has(.agent-mode-demo){padding:0}@media (width<=760px){.stage .agent-mode-demo .ui-agmd{zoom:.8}}

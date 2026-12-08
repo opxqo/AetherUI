@@ -1,0 +1,1 @@
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { AgentMonitor, AgentMonitorRaw, AgentMonitorDemo, type AgentMonitorProps } from \"@aether-ui/react/ui/clean/agent-monitor\";\nexport { default } from \"@aether-ui/react/ui/clean/agent-monitor\";\n";export{e as default};

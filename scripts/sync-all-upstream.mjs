@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 const engineDir = path.resolve("src/affectui-engine");
-const indexFile = path.join(engineDir, "index-aucBiVQ_.js");
+const indexFile = path.join(engineDir, "index-BIaOzCBe.js");
 const indexCode = fs.readFileSync(indexFile, "utf8");
 
 const BLOCK_CATEGORIES = new Set([
@@ -106,7 +106,7 @@ while ((match = slugRegex.exec(indexCode)) !== null) {
   }
 }
 
-console.log(`Parsed ${upstreamMap.size} upstream elements from index-aucBiVQ_.js`);
+console.log(`Parsed ${upstreamMap.size} upstream elements from index-BIaOzCBe.js`);
 
 // Special secondary exports map
 const specialExports = {
@@ -364,6 +364,9 @@ for (const up of upstreamList) {
     if (up.cleanDemo) {
       if (/loadClean:\s*\(\)\s*=>\s*import\("[^"]+"\)/.test(updated)) {
         updated = updated.replace(/loadClean:\s*\(\)\s*=>\s*import\("[^"]+"\)/, `loadClean: () => import("./${up.cleanDemo}")`);
+        updated = updated.replace(/\n\s*loadClean:\s*null,?/g, "");
+      } else if (/loadClean:\s*null/.test(updated)) {
+        updated = updated.replace(/loadClean:\s*null/, `loadClean: () => import("./${up.cleanDemo}")`);
       } else {
         updated = updated.replace(/loadClassic:[^,\n]+,?/, (m) => `${m.replace(/,$/, "")},\n    loadClean: () => import("./${up.cleanDemo}"),`);
       }

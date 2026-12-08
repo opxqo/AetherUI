@@ -1,0 +1,1 @@
+var e="// Canonical component API. Install the package, or use the CLI for a complete standalone export.\nimport \"@aether-ui/react/styles.css\";\nexport { AgentRecap, AgentRecapRaw, AgentRecapDemo, type AgentRecapProps } from \"@aether-ui/react/ui/agent-recap\";\nexport { default } from \"@aether-ui/react/ui/agent-recap\";\n";export{e as default};

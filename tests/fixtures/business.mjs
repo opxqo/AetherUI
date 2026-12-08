@@ -476,4 +476,22 @@ businessProps['model-usage'] = { companies: [] };
 businessProps['reasoning-summary'] = { steps: [] };
 businessProps['tool-calls-network'] = { calls: [] };
 businessProps['voice-session'] = { agent: { id: "v1", name: "Voice", color: "#0190fe" }, status: "idle", turns: [] };
+businessProps['agent-activity-log'] = { entries: [], agents: [] };
+businessProps['agent-board'] = { agents: [], projects: [], outputs: [], updates: [] };
+businessProps['agent-branches'] = { agents: [], tasks: [] };
+businessProps['agent-issue-stack'] = { issues: [] };
+businessProps['agent-time-split'] = { slices: [] };
+businessProps['decision-pipeline'] = { steps: [], runs: [] };
+businessProps['extraction-review'] = { docs: [{ id: "d1", title: "Doc", text: "Sample", fields: [] }], model: { id: "m1", name: "Model" }, cases: [], reasons: [] };
+businessProps['handoff-relay'] = { agents: [], events: [] };
+businessProps['latency-range'] = { points: [], target: 1000 };
+businessProps['prompt-history'] = { turns: [] };
+businessProps['rerank-list'] = { queries: [], chunks: [], model: { id: "m1", name: "Reranker" } };
+businessProps['rewind-branches'] = { branches: [], tasks: [], checkpoints: [] };
+businessProps['run-transit'] = { from: { code: "SRC", label: "Source" }, to: { code: "DST", label: "Destination" }, progress: 0.5 };
+businessProps['run-window'] = { range: [0, 24], start: 8, end: 18, now: 12 };
+businessProps['source-map'] = { docs: [{ id: "d1", title: "Doc", text: "Sample", fields: [] }], model: { id: "m1", name: "Model" } };
+businessProps['token-budget'] = { runs: [], limit: 10000, models: [] };
+businessProps['tool-activity'] = { tools: [], days: [] };
+
 

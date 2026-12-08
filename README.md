@@ -37,15 +37,15 @@
 
 ## 组件与场景
 
-目录包含 **260 个 UI 元素**，覆盖单个控件到完整应用页面。
+目录包含 **296 个 UI 元素**（含 **486 个** Classic/Clean 公开组件变体），覆盖单个控件到完整应用页面。
 
 | 资产 | 数量 | 代表内容 |
 | :--- | ---: | :--- |
-| Components | 76 | Chat Composer、Agent Inbox、Approval Card、Data Table |
-| Screens | 22 | Agent Run、AI Chat、CRM、Analytics、Settings |
-| Blocks | 11 | AI Workspace、Task Board、Pricing Plans |
-| Illustrations | 24 | Voice Orb、Model Wheel、Integration Beam |
-| Motion | 8 | Blur Crossfade、Number Ticker、Text Reveal |
+| Components | 184 | Chat Composer、Agent Activity Log、Agent Board、Token Forecast、Data Table |
+| Screens | 58 | Agent / Investigation、Agent / Executions、AI Chat / Workflow Builder、CRM、Settings |
+| Blocks | 12 | AI Workspace、Task Board、Pricing Plans |
+| Illustrations | 31 | Agent Mode、Voice Orb、Model Wheel、Integration Beam |
+| Motion | 11 | Apricot/Iris/Lagoon Gradient、Blur Crossfade、Number Ticker、Text Reveal |
 
 **围绕 Agent 的工作过程组织界面：**
 

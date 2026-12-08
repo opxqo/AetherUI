@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-CTsRTJUX.js";import{t}from"./HugeiconsIcon-C2cDExRS.js";var n=e();function r({icon:e,size:r=16}){return(0,n.jsx)(t,{icon:e,size:r,color:`currentColor`,"aria-hidden":!0})}export{r as t};

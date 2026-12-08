@@ -1,0 +1,16 @@
+var e={requirements:[`React 19`],whenToUse:[`Where an agent's time went over a day or a week – working, waiting on you, idle – and how much it waited on people`,`A dashboard tile next to other agent chart cards`],whenNotToUse:[`How long each agent of a run took for its part – use Agent Timing`,`Where the time of one run goes, step by step – use Trace Waterfall`],usage:`import { AgentTimeSplit } from "@/components/ui/agent-time-split";
+
+<AgentTimeSplit
+  title="Support agent this week"
+  live
+  slices={[
+    { id: "work", label: "Working", ms: stats.workingMs },
+    { id: "wait", label: "Waiting on you", ms: stats.waitingMs },
+    { id: "idle", label: "Idle", ms: stats.idleMs },
+  ]}
+  onAction={() => openAgent()}
+/>`,examples:[{title:`Your own parts and colors`,code:`<AgentTimeSplit slices={[
+  { id: "tools", label: "Tools", ms: toolsMs, color: "#0190fe" },
+  { id: "model", label: "Thinking", ms: modelMs, color: "#a651f0" },
+  { id: "you", label: "Waiting on you", ms: waitMs, color: "#ee3e9e" },
+]} />`}],props:[{name:`slices`,type:`TimeSlice[]`,description:`{ id, label, ms, color? } – in the order they read; colors default to blue, purple, pink, amber, then gray`},{name:`live`,type:`boolean`,description:`The agent is at work right now – the last tick of the first part shimmers`},{name:`ticks`,type:`number`,default:`60`,description:`How many ticks the strip has (12–160); every part with time gets one at least`},{name:`title`,type:`string`,default:`"Agent Time Split"`,description:`Heading on the frame`},{name:`icon`,type:`ReactNode`,description:`A small mark before the title – defaults to a stopwatch, in purple`},{name:`actionLabel / onAction`,type:`string / () => void`,default:`"Open"`,description:`The button on the top right – it shows when onAction is given`},{name:`formatDuration`,type:`(ms: number) => string`,default:`"38h 48m"`,description:`Formats every time`},{name:`className`,type:`string`,description:`Extra class on the root`}],keyboard:[{keys:[`Tab`],description:`Moves through the parts – each one keeps its ticks while the rest steps back – and on to Open`}],accessibility:[`Every part is a stop that reads its name, time and share; the strip itself is decoration`,`Shares always add up to the strip, so no part is lost to rounding`],motion:[`The ticks grow in from left to right as a wave`,`While the agent is at work, the last working tick shimmers`,`Pointing at a part fades every other tick, legend item and part`,`With prefers-reduced-motion everything appears at once`],responsive:[`Built on a container query; under 420px the legend steps aside and every part says its name – the card keeps the same size as every agent chart card`,`Dark mode built in: switches when an ancestor (usually <html>) has the class dark or data-theme="dark"`],aiNotes:[`More than four slices: the three largest stay, the rest join in one gray "Other (n)"`,`A tiny share reads "<1%", not 0%; past 100 hours the time reads in days ("4d 12h")`,`When the names get long the legend steps aside and every part carries its own name`,`ms per part; broken or negative values count as nothing`,`Put the agent at work first – live makes its last tick shimmer`,`Colors are variables on .ui-ats – --ui-ats-c0 … --ui-ats-c4 for the parts`],related:[`tool-activity`,`latency-range`,`run-transit`,`agent-timing`]};export{e as docs};

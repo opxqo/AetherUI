@@ -10,8 +10,8 @@ import React, {
 import { AFFECTUI_CATALOG } from "../affectui-engine/catalog.js";
 import { ScreenFullContext } from "../affectui-engine/context.js";
 import { BRAND_CONFIG } from "../brand.config.js";
-import { DesignSystemPage } from "../affectui-engine/DesignSystemPage-B_kAkqZd.js";
-import { K as AUI_DESIGN_SYSTEM_PAGES, jt as AUI_TOKENS_LIST } from "../affectui-engine/index-aucBiVQ_.js";
+import { DesignSystemPage } from "../affectui-engine/DesignSystemPage-_KQbac0z.js";
+import { Z as AUI_DESIGN_SYSTEM_PAGES, Pt as AUI_TOKENS_LIST } from "../affectui-engine/index-BIaOzCBe.js";
 import "./showcase.css";
 
 /* ============================================================================
@@ -2056,7 +2056,7 @@ export default function AffectUIShowcase() {
                 triggerHaptic("light");
                 setCmdOpen(true);
               }}
-              title="Search 260+ components (⌘K)"
+              title="Search 296+ components (⌘K)"
             >
               {Icons.search}
               <span style={{ opacity: 0.75, fontSize: 11.5, fontFamily: "ui-monospace, monospace" }}>
@@ -2667,7 +2667,7 @@ export default function AffectUIShowcase() {
                 className="am-eyebrow"
               >
                 {Icons.vercel}
-                <span>Backed by Vercel OSS Program · 260 Production Elements</span>
+                <span>Backed by Vercel OSS Program · 296 Production Elements</span>
               </a>
 
               {/* Main Headline with Micro Spring Physics & DiaTextReveal */}
@@ -2694,7 +2694,7 @@ export default function AffectUIShowcase() {
 
               {/* Supporting Text */}
               <p className="text-fluid-sub am-hero__sub">
-                260+ copy-paste React components, AI agent screens, transitions &amp; UI effects in Classic and Clean styles.
+                296+ copy-paste React components, AI agent screens, transitions &amp; UI effects in Classic and Clean styles.
               </p>
 
               {/* Hero CTAs */}
@@ -2921,7 +2921,7 @@ export default function AffectUIShowcase() {
                   Ready to make your interface feel alive?
                 </h2>
                 <p className="text-fluid-sub am-cta-card__sub">
-                  260+ copy-paste React components for AI agent workflows, spring physics, tactile cards, and UI effects. Free and open-source.
+                  296+ copy-paste React components for AI agent workflows, spring physics, tactile cards, and UI effects. Free and open-source.
                 </p>
 
                 <div className="am-cta-card__actions">
@@ -3068,7 +3068,7 @@ export default function AffectUIShowcase() {
                     openDetail(cmdItems[cmdIndex].slug);
                   }
                 }}
-                placeholder="Search 260+ components, screens, blocks & motion..."
+                placeholder="Search 296+ components, screens, blocks & motion..."
                 className="am-cmd-input"
               />
               <span className="am-cmd-esc">esc</span>
@@ -3076,7 +3076,7 @@ export default function AffectUIShowcase() {
 
             <div className="am-cmd-cats no-scrollbar">
               {[
-                { id: "all", label: "All (260)" },
+                { id: "all", label: "All (296)" },
                 { id: "component", label: "Components" },
                 { id: "screen", label: "Screens" },
                 { id: "block", label: "Blocks" },
